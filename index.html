@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blinking webpage</title>
+    <style>
+        .text{
+            border: 2px solid #000;
+            animation: blink 5s infinite;
+        }
+        @keyframes blink{
+            0%{border-color: #000;}
+            50%{border-color: blue;}
+            100%{border-color: orange;}
+        }
+    </style>
+</head>
+<body>
+    <input type="text" id="text" class="text" placeholder="Username">
+</body>
+</html>
